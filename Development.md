@@ -100,6 +100,12 @@ Events:
     
 ### User
 ```markup
+public class MyWorldListener extends MultiWorldListener {
+
+    public MyWorldListener(@NotNull final MultiWorldBukkitApi multiWorldApi) {
+        super(multiWorldApi);
+    }
+
     @EventHandler(priority = EventPriority.NORMAL)
     public void handlePlayerLevelChange(final PlayerLevelChangeEvent event) {
         final Player player = event.getPlayer();
@@ -116,4 +122,6 @@ Events:
             player.teleport(BukkitWorldLocation.to(user.getLastLocation()));
         }
     }
+
+}
 ```
