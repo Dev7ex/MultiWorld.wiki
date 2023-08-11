@@ -66,4 +66,33 @@ public class MyWorldPlugin extends JavaPlugin {
 
 }
 ```
+## Features
+### Events
 
+```markup
+public class MyWorldListener extends MultiWorldListener {  
+  
+    public MyWorldListener(@NotNull final MultiWorldBukkitApi multiWorldApi) {  
+        super(multiWorldApi);  
+  }  
+  
+    @EventHandler(priority = EventPriority.NORMAL)  
+    public void handleUserLogin(final WorldUserLoginEvent event) {  
+        event.getUser().sendMessage("Hello from MyWorldPlugin!");  
+    }  
+  
+}
+```
+
+Events:
+
+ - MultiWorldStartupCompleteEvent
+ - WorldUserEnterPortalEvent 
+ - WorldUserLoginEvent 
+ - WorldUserLogoutEvent 
+ - WorldUserTeleportWorldEvent 
+ - WorldCloneEvent 
+ - WorldCreateEvent 
+ - WorldDeleteEvent 
+ - WorldFlagChangeEvent 
+    
