@@ -100,7 +100,7 @@ Events:
     
 ### User
 ```markup
-@EventHandler(priority = EventPriority.NORMAL)
+    @EventHandler(priority = EventPriority.NORMAL)
     public void handlePlayerLevelChange(final PlayerLevelChangeEvent event) {
         final Player player = event.getPlayer();
 
