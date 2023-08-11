@@ -3,6 +3,7 @@
 MultiWorld has its own API which allows you to add your own generators or to override methods
 
 GitHub: https://github.com/Dev7ex/MultiWorld
+
 Discord: https://discord.gg/tBtzYp9cP
 
 ## Project Setup
@@ -27,20 +28,21 @@ Discord: https://discord.gg/tBtzYp9cP
 ## First steps
 
 Example Plugin.yml
-
-> api-version: 1.16  
+```markup
+api-version: 1.16  
 author: yourName  
 database: false  
 depend: [MultiWorld]  
-description: ${project.description}  
+description: MyWorldPlugin  
 load: POSTWORLD  
 loadbefore: [ ]  
 main: your.plugin.main  
 name: MyWorldPlugin  
 prefix: MyWorldPlugin  
 softdepend: []  
-version: ${project.version}  
+version: 1.0.0  
 website:
+```
 
 Create Main Class
 ```markup
