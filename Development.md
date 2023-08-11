@@ -100,18 +100,20 @@ Events:
     
 ### User
 ```markup
-@EventHandler(priority = EventPriority.NORMAL)  
-public void handlePlayerLevelChange(final PlayerLevelChangeEvent event) {  
-    final Player player = event.getPlayer();  
- if (super.getUserProvider().getUser(player.getUniqueId()).isEmpty()) {  
-        return;  
-  }  
-    final WorldUser user = super.getUserProvider().getUser(player.getUniqueId()).get();  
- if (event.getNewLevel() > 10) {  
-        if (user.getLastLocation() == null) {  
-            return;  
-  }  
-        player.teleport(BukkitWorldLocation.to(user.getLastLocation()));  
-  }  
-}
+@EventHandler(priority = EventPriority.NORMAL)
+    public void handlePlayerLevelChange(final PlayerLevelChangeEvent event) {
+        final Player player = event.getPlayer();
+
+        if (super.getUserProvider().getUser(player.getUniqueId()).isEmpty()) {
+            return;
+        }
+        final WorldUser user = super.getUserProvider().getUser(player.getUniqueId()).get();
+
+        if (event.getNewLevel() > 10) {
+            if (user.getLastLocation() == null) {
+                return;
+            }
+            player.teleport(BukkitWorldLocation.to(user.getLastLocation()));
+        }
+    }
 ```
