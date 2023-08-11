@@ -17,9 +17,9 @@ Discord: https://discord.gg/tBtzYp9cP
 ```
 
 ```markup
-        <dependency>
-	    <groupId>com.github.dev7ex</groupId>
-	    <artifactId>multiworld-api-bukkit</artifactId>
-	    <version>VERSION</version>
+	<dependency>
+	    <groupId>com.github.jitpack</groupId>
+	    <artifactId>example</artifactId>
+	    <version>1.1</version>
 	</dependency>
 ```
