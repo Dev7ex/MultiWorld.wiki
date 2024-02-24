@@ -7,3 +7,5 @@
 ## Instructions
 
 * Download the .jar file of the plugin
+* Move the downloaded file to the /plugins/ directory in your Minecraft server folder.
+* If the server is already running then it can be reloaded with /reload if errors occur then stop the server first and start it again
