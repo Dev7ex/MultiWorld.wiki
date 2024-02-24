@@ -11,3 +11,5 @@
 * If the server is already running then it can be reloaded with /reload if errors occur then stop the server first and start it again
 
 ## Commands & Permissions
+
+* **/world back **
