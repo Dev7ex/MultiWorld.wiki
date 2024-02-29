@@ -21,7 +21,7 @@ Discord: https://discord.gg/FXwsh2CWKp
 	<dependency>
 	    <groupId>com.github.dev7ex</groupId>
 	    <artifactId>multiworld-api-bukkit</artifactId>
-	    <version>1.4.3-SNAPSHOT</version>
+	    <version>1.5.1-SNAPSHOT</version>
 	</dependency>
 ```
 
