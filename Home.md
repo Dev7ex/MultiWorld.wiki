@@ -1,1 +1,1 @@
-Welcome to the MultiWorld wiki!
+![](https://github.com/Dev7ex/MultiWorld/blob/master/resources/images/Title.png)
