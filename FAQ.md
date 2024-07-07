@@ -1,3 +1,3 @@
-What is MultiWorld?
+# What is MultiWorld?
 
-# » MultiWorld is a versatile world management system for Minecraft
+## » MultiWorld is a versatile world management system for Minecraft
