@@ -32,4 +32,4 @@
 
 ## Community
 - [Discussion](https://github.com/Dev7ex/MultiWorld/discussions)
-- [Feature Requests](Feature-Requests)
+- [Feature Requests](https://github.com/Dev7ex/MultiWorld/issues/new)
