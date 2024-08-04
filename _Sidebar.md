@@ -31,5 +31,5 @@
 - [Release Notes](Release-Notes)
 
 ## Community
-- [Discussion](https://github.com/Dev7ex/MultiWorld/discussions)
+- [Discussion](https://www.spigotmc.org/threads/multiworld-bukkit.506959/)
 - [Feature Requests](https://github.com/Dev7ex/MultiWorld/issues/new)
