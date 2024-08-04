@@ -7,9 +7,7 @@ Welcome to the GitHub Wiki for **MultiWorld**, a Spigot plugin developed by Dev7
 - **Multiple Worlds Management**: Easily create, delete, and manage multiple worlds without restarting your server.
 - **World Teleportation**: Smoothly teleport players between worlds with customizable commands and permissions.
 - **Custom World Generation**: Support for custom world generators to create unique and diverse landscapes.
-- **Per-World Inventories**: Separate player inventories and experience per world to maintain distinct gameplay experiences.
 - **World-Specific Settings**: Configure individual settings for each world, including game rules, difficulty, and more.
-- **Economy Integration**: Seamlessly integrate with popular economy plugins to maintain a consistent player economy across worlds.
 
 ## Getting Started
 
