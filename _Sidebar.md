@@ -31,5 +31,5 @@
 - [Release Notes](Release-Notes)
 
 ## Community
-- [Discussion](Discussion)
+- [Discussion](https://github.com/Dev7ex/MultiWorld/discussions)
 - [Feature Requests](Feature-Requests)
