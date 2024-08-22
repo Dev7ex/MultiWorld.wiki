@@ -18,3 +18,5 @@
    /stop
 
 2. Navigate to the Plugins Directory: Go to the plugins folder in your Spigot server directory:
+```bash
+   cd /path/to/your/spigot/plugins
