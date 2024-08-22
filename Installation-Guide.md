@@ -16,3 +16,5 @@
 1. **Stop Your Spigot Server**: Before adding new plugins, make sure your server is stopped to avoid any issues. Use the following command:
    ```bash
    /stop
+
+2. Navigate to the Plugins Directory: Go to the plugins folder in your Spigot server directory:
