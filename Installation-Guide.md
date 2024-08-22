@@ -25,3 +25,8 @@
 
 ### 3. Install the Plugins
 
+Place the Plugin Files: Copy the downloaded .jar files for MultiWorld and FacilisCommon into the plugins directory. You can use a file manager or command-line tools:
+   ```bash
+   cp /path/to/downloaded/MultiWorld.jar /path/to/your/spigot/plugins/
+   cp /path/to/downloaded/FacilisCommon.jar /path/to/your/spigot/plugins/
+   ```
