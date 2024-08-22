@@ -1,8 +1,5 @@
 The MultiWorld configuration file is very straightforward. When updating existing files, new entries are added, and the updates are applied accordingly. Unfortunately, the YAML format does not retain comments, but they can be reviewed here.
 
-<details>
-<summary>config.yml</summary>
-
 ```yaml
 #      __  ___      ____  _ _       __           __    __
 #    /  |/  /_  __/ / /_(_) |     / /___  _____/ /___/ /
@@ -68,5 +65,3 @@ settings:
   # Should MultiWorld connect the worlds with each other via the registered data?
   world-link-enabled: true
 ```
-
-</details>
