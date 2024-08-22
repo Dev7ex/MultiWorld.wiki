@@ -1,5 +1,3 @@
-# Installation Guide for MultiWorld Plugin by Dev7ex
-
 ## Prerequisites
 
 1. **Spigot Server**: Ensure you have a running Spigot server. If not, follow the [Spigot Installation Guide](https://www.spigotmc.org/wiki/spigot-installation/).
