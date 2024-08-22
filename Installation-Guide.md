@@ -1,0 +1,20 @@
+# Installation Guide for MultiWorld Plugin by Dev7ex
+
+## Prerequisites
+
+1. **Spigot Server**: Ensure you have a running Spigot server. If not, follow the [Spigot Installation Guide](https://www.spigotmc.org/wiki/spigot-installation/).
+
+2. **Java**: Make sure you have Java 17 or higher installed. You can download it from the [AdoptOpenJDK website](https://adoptium.net/) or another trusted source.
+
+## Step-by-Step Installation
+
+### 1. Download Required Files
+
+- **MultiWorld Plugin**: Download the latest version of the MultiWorld plugin from the [Dev7ex GitHub repository](https://github.com/Dev7ex/MultiWorld).
+- **FacilisCommon Plugin**: Download the FacilisCommon plugin from the [Dev7ex GitHub repository](https://github.com/Dev7ex/FacilisCommon) or from the plugin's official page if available.
+
+### 2. Prepare Your Server
+
+1. **Stop Your Spigot Server**: Before adding new plugins, make sure your server is stopped to avoid any issues. Use the following command:
+   ```bash
+   /stop
