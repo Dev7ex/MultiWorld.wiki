@@ -44,3 +44,23 @@
 3. Configure MultiWorld: Similarly, locate the MultiWorld configuration file in the plugins/MultiWorld directory. Open config.yml and adjust the settings according to your preferences. Refer to the sample configuration provided in the MultiWorld documentation for guidance.
 
 ### 5. Verify Plugin Installation
+
+1. Check Plugin List: Once the server has started, use the /plugins command to ensure both MultiWorld and FacilisCommon are listed as enabled:
+   ```bash
+   /plugins
+   ```
+
+2. Review Console Logs: Check the server console for any errors related to plugin loading. Look for messages confirming that MultiWorld and FacilisCommon have been successfully loaded.
+
+### 6. Test Plugin Functionality
+
+1. Plugin Not Loaded: If the plugin does not load, check for any missing dependencies or errors in the configuration files. Ensure that both MultiWorld and FacilisCommon are compatible with your version of Spigot.
+
+1. Basic Commands: Test basic MultiWorld commands to ensure the plugin is working as expected. For example, use commands like:
+   ```bash
+   /mw create Test 
+   ```
+
+2. Check Dependencies: Ensure that all required dependencies and configurations are properly set. Refer to the plugin documentation for advanced configurations and troubleshooting tips.
+
+Troubleshooting
