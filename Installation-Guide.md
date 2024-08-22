@@ -25,8 +25,22 @@
 
 ### 3. Install the Plugins
 
-Place the Plugin Files: Copy the downloaded .jar files for MultiWorld and FacilisCommon into the plugins directory. You can use a file manager or command-line tools:
+1. Place the Plugin Files: Copy the downloaded .jar files for MultiWorld and FacilisCommon into the plugins directory. You can use a file manager or command-line tools:
    ```bash
    cp /path/to/downloaded/MultiWorld.jar /path/to/your/spigot/plugins/
    cp /path/to/downloaded/FacilisCommon.jar /path/to/your/spigot/plugins/
    ```
+
+2. Verify the Plugins: Check that the files are correctly placed in the plugins directory:
+   ```bash
+   ls /path/to/your/spigot/plugins
+   ```
+### 4. Configure the Plugins
+
+1. Start Your Spigot Server: Start the server to generate configuration files for the plugins:
+
+2. Configure FacilisCommon: Locate the FacilisCommon configuration file in the plugins/FacilisCommon directory. Edit config.yml to fit your server’s needs.
+
+3. Configure MultiWorld: Similarly, locate the MultiWorld configuration file in the plugins/MultiWorld directory. Open config.yml and adjust the settings according to your preferences. Refer to the sample configuration provided in the MultiWorld documentation for guidance.
+
+### 5. Verify Plugin Installation
