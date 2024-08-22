@@ -20,7 +20,7 @@
 
 2. Navigate to the Plugins Directory: Go to the plugins folder in your Spigot server directory:
    ```bash
-cd /path/to/your/spigot/plugins
+   cd /path/to/your/spigot/plugins
    ```
 
 ### 3. Install the Plugins
