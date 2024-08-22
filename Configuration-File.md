@@ -1,0 +1,1 @@
+The MultiWorld configuration file is very straightforward. When updating existing files, new entries are added, and the updates are applied accordingly. Unfortunately, the YAML format does not retain comments, but they can be reviewed here.
