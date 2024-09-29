@@ -25,8 +25,8 @@
 
 ## Development
 - [Introduction](Introduction)
-- [Setting up the project](Setting up the project)
-- [First steps](First steps)
+- [Project](Project)
+- [Steps](Steps)
 - [Features](Features)
 
 ## Changelog
