@@ -24,8 +24,10 @@
 - [Support](Support)
 
 ## Development
-- [Contributing](Contributing)
-- [API Documentation](API-Documentation)
+- [Introduction](Introduction)
+- [Setting up the project](Setting up the project)
+- [First steps](First steps)
+- [Features](Features)
 
 ## Changelog
 - [Release Notes](Release-Notes)
