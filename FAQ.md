@@ -27,6 +27,13 @@ Example: `/world backup AdventureWorld`.
 
 ---
 
+### Question 5: What should I do if a world fails to load?
+**Answer:**  
+If a world fails to load, check if the world files are intact and ensure that the world folder is correctly placed in the server's root directory. You can also try re-importing the world with `/world import <Name> <Environment>` if needed.
+
+---
+
+
 ### Question 6: How can I generate a clear and accurate error message?
 **Answer:**  
 Here's a refined version of your response:
@@ -38,3 +45,9 @@ To accurately diagnose and resolve your issue, I need the following information:
 3. **Optional:** If the issue is complex or difficult to describe, consider providing a video that demonstrates the error. Ensure that the error details are fully visible in the console.
 
 Providing this information will help us categorize and troubleshoot your issue effectively.
+
+---
+
+### Question 7: Is there support for separate inventories across different worlds?
+**Answer:** 
+The developer, Dev7ex, is currently working on an add-on for MultiWorld that will enable support for separate inventories across worlds. This add-on will be marketed as **MultiWorld-Inventories**. However, there is no confirmed release date for it yet.
