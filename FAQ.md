@@ -49,4 +49,5 @@ Providing this information will help us categorize and troubleshoot your issue e
 
 ### Question 7: Is there support for separate inventories across different worlds?
 **Answer:** 
+
 The developer, Dev7ex, is currently working on an add-on for MultiWorld that will enable support for separate inventories across worlds. This add-on will be marketed as **MultiWorld-Inventories**. However, there is no confirmed release date for it yet.
