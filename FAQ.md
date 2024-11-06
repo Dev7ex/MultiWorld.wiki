@@ -27,6 +27,14 @@ Example: `/world backup AdventureWorld`.
 
 ---
 
-### Question 5: What should I do if a world fails to load?
+### Question 6: How can I generate a clear and accurate error message?
 **Answer:**  
-If a world fails to load, check if the world files are intact and ensure that the world folder is correctly placed in the server's world directory. You can also try re-importing the world with `/world import <Name> <Environment>` if needed.
+Here's a refined version of your response:
+
+To accurately diagnose and resolve your issue, I need the following information:
+
+1. **Complete server log** showing the error.
+2. **Server software and version**—please check in advance if MultiWorld supports this version. If it’s unsupported, try reproducing the error on a compatible server version before reporting.
+3. **Optional:** If the issue is complex or difficult to describe, consider providing a video that demonstrates the error. Ensure that the error details are fully visible in the console.
+
+Providing this information will help us categorize and troubleshoot your issue effectively.
