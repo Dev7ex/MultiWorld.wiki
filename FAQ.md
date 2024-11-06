@@ -16,7 +16,7 @@ Example: `/world import ExistingWorld NORMAL -t NORMAL`.
 
 ### Question 3: How can I set permissions for world commands?
 **Answer:**  
-To set permissions, assign the necessary permissions for each command. For example, to allow the `/world create` command, grant the permission `multiworld.command.world.create` to the desired player or group. This can typically be done using a permissions manager plugin, such as LuckPerms.
+To set permissions, assign the necessary permissions for each command. For example, to allow the `/world create` command, grant the permission `multiworld.command.world.create` to the desired player or group. This can typically be done using a permissions manager plugin, such as MultiPerms.
 
 ---
 
