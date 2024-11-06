@@ -29,4 +29,4 @@ Example: `/world backup AdventureWorld`.
 
 ### Question 5: What should I do if a world fails to load?
 **Answer:**  
-If a world fails to load, check if the world files are intact and ensure that the world folder is correctly placed in the server's root directory. You can also try re-importing the world with `/world import <Name> <Environment>` if needed.
+If a world fails to load, check if the world files are intact and ensure that the world folder is correctly placed in the server's world directory. You can also try re-importing the world with `/world import <Name> <Environment>` if needed.
