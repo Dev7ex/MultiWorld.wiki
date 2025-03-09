@@ -1,6 +1,3 @@
-The MultiWorld configuration file is very straightforward. When updating existing files, new entries are added, and the updates are applied accordingly. Unfortunately, the YAML format does not retain comments, but they can be reviewed here.
-
-```yaml
 #      __  ___      ____  _ _       __           __    __
 #    /  |/  /_  __/ / /_(_) |     / /___  _____/ /___/ /
 #   / /|_/ / / / / / __/ /| | /| / / __ \/ ___/ / __  /
@@ -12,7 +9,7 @@ The MultiWorld configuration file is very straightforward. When updating existin
 config-version: ${project.version}
 # General
 prefix: '§8[§bMultiWorld§8]§r'
-
+# Settings
 settings:
   # Should you be able to enter Nether/End worlds with the command /world telport <Player> <World>
   access-nether-world-via-command: true
@@ -70,4 +67,3 @@ settings:
   time-format: dd.MM.yyyy HH:mm:ss
   # Should MultiWorld connect the worlds with each other via the registered data?
   world-link-enabled: true
-```
