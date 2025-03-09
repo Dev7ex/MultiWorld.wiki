@@ -9,7 +9,7 @@
     <li>Create and manage unlimited worlds</li>
     <li>Supports various world types (Normal, Nether, End, Flat, etc.)</li>
     <li>Easily teleport between worlds</li>
-    <li>Set individual gamerules per world</li>
+    <li>Set individual flags per world</li>
     <li>Supports Multiverse-Core imports</li>
     <li>Lightweight and high-performance solution</li>
 </ul>
