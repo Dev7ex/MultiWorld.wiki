@@ -1,4 +1,4 @@
-#      __  ___      ____  _ _       __           __    __
+`#      __  ___      ____  _ _       __           __    __
 #    /  |/  /_  __/ / /_(_) |     / /___  _____/ /___/ /
 #   / /|_/ / / / / / __/ /| | /| / / __ \/ ___/ / __  /
 #  / /  / / /_/ / / /_/ / | |/ |/ / /_/ / /  / / /_/ /
@@ -66,4 +66,4 @@ settings:
   # The time format in which information is displayed
   time-format: dd.MM.yyyy HH:mm:ss
   # Should MultiWorld connect the worlds with each other via the registered data?
-  world-link-enabled: true
+  world-link-enabled: true`
